@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fairy Godmother Events</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      color: #333;
+      background: #79BAD9;
+    }
+    header {
+      position: relative;
+      text-align: center;
+      color: white;
+      background: url('background.png') no-repeat center center;
+      background-size: cover;
+      padding: 120px 20px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 3rem;
+    }
+    header p.subtitle {
+      margin: 10px 0 30px;
+      font-size: 1.4rem;
+    }
+    header .cta-btn {
+      display: inline-block;
+      padding: 12px 24px;
+      font-size: 1.2rem;
+      color: white;
+      background-color: #e91e63;
+      text-decoration: none;
+      border-radius: 4px;
+    }
+    .section {
+      padding: 60px 20px;
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    .characters {
+      text-align: center;
+    }
+    .characters img {
+      width: 200px;
+      margin: 10px;
+      border-radius: 8px;
+      transition: transform .3s ease;
+    }
+    .characters img:hover {
+      transform: scale(1.05);
+    }
+    .services ul {
+      list-style: none;
+      padding: 0;
+    }
+    .services ul li {
+      margin: 8px 0;
+      font-size: 1.2rem;
+    }
+    .pricing {
+      text-align: center;
+    }
+    .pricing p {
+      margin: 8px 0;
+      font-size: 1.3rem;
+    }
+    .booking {
+      background: white;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 40px 20px;
+      max-width: 800px;
+      margin: 0 auto 60px auto;
+    }
+    .booking h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 2rem;
+    }
+    .booking form {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    .booking form .full-width {
+      grid-column: 1 / -1;
+    }
+    .booking label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: bold;
+    }
+    .booking input, .booking select, .booking textarea {
+      width: 100%;
+      padding: 8px;
+      font-size: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      box-sizing: border-box;
+    }
+    .booking button {
+      grid-column: 1 / -1;
+      padding: 14px;
+      font-size: 1.2rem;
+      background-color: #e91e63;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 24px 20px;
+    }
+    footer a {
+      color: #e91e63;
+      text-decoration: none;
+    }
+    @media (max-width: 600px) {
+      .booking form {
+        grid-template-columns: 1fr;
+      }
+      header {
+        padding: 80px 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Fairy Godmother Events</h1>
+    <p class="subtitle"><i>Special guests for every occasion!</i></p>
+    <button type="submit"><a href=https://docs.google.com/forms/d/e/1FAIpQLSfRLGu2QrgVBcZ-mD1C0PCUwCMBjFTam8tFi7XgQhgh_tXruQ/viewform?usp=publish-editor">  <h2>Book Your Event Now!</h2></a></button>
+    </form>
+  </header>
+
+  <section class="section characters">
+    <h2>Choose your princess!</h2>
+    <p>New Characters Coming Soon!</p>
+    <div>
+      <img src="https://live.staticflickr.com/65535/54908370504_3c18c07b8e_z.jpg" >
+      <img src="https://live.staticflickr.com/65535/54907254082_11ec49691b_z.jpg">
+      <img src="https://live.staticflickr.com/65535/54908119996_ec0875a9f6_z.jpg">
+      <img src=" https://live.staticflickr.com/65535/54919751585_2cfcfbf97d_b.jpg">
+      <img src="https://live.staticflickr.com/65535/54908434145_652b305ed3_z.jpg">
+     
+    </div>
+    <p>Based in Baltimore, we travel all over the Maryland/DC region!</p>
+  </section>
+
+  <section class="section services"><center>
+    <h2>Our parties include your choices of:</h2>
+    <ul>
+      <li>Sing-alongs!</li>
+      <li>Dancing games!</li>
+      <li>Storytime!</li>
+      <li>Crafts!</li>
+      <li>Glitter tattoos!</li>
+      <li>A coronation ceremony!</li>
+      <li>And, of course, making memories with your favorite princess!</li>
+    </ul>
+  </section>
+
+<center><p><iframe width="420" height="315"
+src="https://youtu.be/cl_DZH1ZCAI?si=69mNxlULbv9L8PjF">
+</iframe><iframe width="420" height="315"
+src="https://youtu.be/93IQvZJh9Qg?si=FRmZzMfSwzUA583B">
+<p></iframe><iframe width="420" height="315"
+src="https://youtu.be/Qaafa1QjLD0?si=n91O0LCspMNivKp9">
+</iframe><iframe width="420" height="315"
+src="https://youtu.be/nQdzIuvRSMw?si=gqwcJoL5dUJzQj5R">
+      </iframe></center>
+
+
+   <center>   <button type="submit"><a href=https://docs.google.com/forms/d/e/1FAIpQLSfRLGu2QrgVBcZ-mD1C0PCUwCMBjFTam8tFi7XgQhgh_tXruQ/viewform?usp=publish-editor">  <h2>Book Your Event Now!</h2></a></button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Fairy Godmother Events. All rights reserved.</p>
+    <p>Contact us at <a href="mailto:valeriemholt@gmail.com">valeriemholt@gmail.com</a> | Phone: 240-888-2717</p>
+    <p>Serving the Maryland &amp; DC region.</p>
+  </footer>
+
+</body>
+</html>
+</html></center>
